@@ -1,5 +1,5 @@
 import { useEffect } from 'react'
-import { BrowserRouter, Routes, Route, useLocation } from 'react-router-dom'
+import { BrowserRouter, Routes, Route, Navigate, useLocation } from 'react-router-dom'
 import Navbar from './components/Navbar.jsx'
 import Footer from './components/Footer.jsx'
 import Home from './pages/Home.jsx'
@@ -29,6 +29,8 @@ export default function App() {
         <Route path="/" element={<Home />} />
         <Route path="/work" element={<Projects />} />
         <Route path="/projects" element={<Projects />} />
+        <Route path="/work/arise" element={<Navigate to="/work/homeward" replace />} />
+        <Route path="/work/mindshield" element={<Navigate to="/work/homeward" replace />} />
         <Route path="/work/:slug" element={<ProjectDetail />} />
         <Route path="*" element={<NotFound />} />
       </Routes>
