@@ -32,7 +32,7 @@
 }
 .cover:hover .tile { filter: brightness(1.06); }
 
-.toneOwn { background: var(--ink); color: var(--paper); }
+.toneOwn { background: var(--tile); color: var(--tile-ink); }
 .toneClient { background: var(--surface); color: var(--ink); }
 .toneProgress { background: var(--accent-soft); color: var(--ink); }
 

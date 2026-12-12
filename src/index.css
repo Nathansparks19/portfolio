@@ -9,6 +9,8 @@
   --accent-soft: #E3EDE6;
   --accent-ink: #FFFFFF;
   --control: #7D857F;
+  --tile: #14231C;
+  --tile-ink: #F4F2EC;
 
   --font: 'Instrument Sans Variable', 'Instrument Sans', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
   --wrap: 1120px;
@@ -27,6 +29,8 @@
     --accent-soft: #1A2E24;
     --accent-ink: #0E1612;
     --control: #5E6E66;
+    --tile: #1A2E24;
+    --tile-ink: #E8EDE9;
   }
 }
 
