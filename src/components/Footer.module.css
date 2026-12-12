@@ -18,5 +18,5 @@
   list-style: none;
 }
 
-.links a { text-decoration: none; transition: color .15s; }
+.links a { display: inline-flex; align-items: center; min-height: 44px; text-decoration: none; transition: color .15s; }
 .links a:hover { color: var(--accent); }

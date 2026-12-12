@@ -4,6 +4,8 @@ import styles from './ProjectCard.module.css'
 
 const initials = title => title.replace(/[^A-Za-zÀ-ÿ ]/g, '').split(' ').filter(Boolean).slice(0, 2).map(w => w[0]).join('').toUpperCase()
 
+const listify = xs => xs.length < 2 ? xs.join('') : `${xs.slice(0, -1).join(', ')} and ${xs[xs.length - 1]}`
+
 const toneFor = group => ({ own: styles.toneOwn, client: styles.toneClient, progress: styles.toneProgress }[group] || styles.toneOwn)
 
 export default function ProjectCard({ p }) {
@@ -24,7 +26,7 @@ export default function ProjectCard({ p }) {
           <Link to={`/work/${p.slug}`}>{p.title}</Link>
         </h3>
         <p className={styles.summary}>{p.summary}</p>
-        <p className={styles.stack}>{p.stack.join(' · ')}</p>
+        <p className={styles.stack}>Built with {listify(p.stack)}.</p>
         <div className={styles.links}>
           <Link to={`/work/${p.slug}`} className="text-link">Case study</Link>
           {p.link && (
