@@ -8,8 +8,11 @@
   --accent:  #1E6B4A;
   --accent-soft: #E3EDE6;
   --accent-ink: #FFFFFF;
+  --control: #7D857F;
+  --tile: #14231C;
+  --tile-ink: #F4F2EC;
 
-  --font: 'Schibsted Grotesk', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font: 'Instrument Sans Variable', 'Instrument Sans', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
   --wrap: 1120px;
   --gutter: clamp(20px, 5vw, 48px);
   color-scheme: light dark;
@@ -25,6 +28,9 @@
     --accent:  #5FC596;
     --accent-soft: #1A2E24;
     --accent-ink: #0E1612;
+    --control: #5E6E66;
+    --tile: #1A2E24;
+    --tile-ink: #E8EDE9;
   }
 }
 
@@ -38,13 +44,14 @@ body {
   background: var(--paper);
   color: var(--ink);
   font-family: var(--font);
-  font-size: 16px;
-  line-height: 1.6;
+  font-size: 17px;
+  line-height: 1.55;
   -webkit-font-smoothing: antialiased;
-  font-feature-settings: 'ss01';
 }
 
 img { display: block; max-width: 100%; }
+h1, h2, h3 { text-wrap: balance; }
+p, dd, li { text-wrap: pretty; }
 a { color: inherit; }
 ::selection { background: var(--accent); color: var(--accent-ink); }
 
@@ -66,8 +73,9 @@ a { color: inherit; }
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  padding: 11px 18px;
-  font: 600 14px/1 var(--font);
+  min-height: 44px;
+  padding: 12px 20px;
+  font: 600 15px/1 var(--font);
   text-decoration: none;
   border-radius: 999px;
   border: 1.5px solid var(--ink);
@@ -85,6 +93,7 @@ a { color: inherit; }
   display: inline-flex;
   align-items: center;
   gap: 4px;
+  min-height: 44px;
   font-weight: 600;
   text-decoration: underline;
   text-decoration-thickness: 1.5px;

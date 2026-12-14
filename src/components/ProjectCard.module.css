@@ -32,9 +32,9 @@
 }
 .cover:hover .tile { filter: brightness(1.06); }
 
-.toneOwn { background: var(--accent); color: var(--accent-ink); }
-.toneClient { background: var(--ink); color: var(--paper); }
-.toneProgress { background: var(--accent-soft); color: var(--accent); }
+.toneOwn { background: var(--tile); color: var(--tile-ink); }
+.toneClient { background: var(--surface); color: var(--ink); }
+.toneProgress { background: var(--accent-soft); color: var(--ink); }
 
 .tileKind { font-size: 13px; opacity: .8; }
 .tileMark {
@@ -46,14 +46,14 @@
   opacity: .9;
 }
 
-.body { padding-top: 16px; }
+.body { padding-top: 8px; }
 
 .title {
   font-size: 19px;
   font-weight: 700;
   letter-spacing: -0.01em;
 }
-.title a { text-decoration: none; transition: color .15s; }
+.title a { display: inline-flex; align-items: center; min-height: 44px; text-decoration: none; transition: color .15s; }
 .title a:hover { color: var(--accent); }
 
 .summary { margin-top: 6px; font-size: 15px; line-height: 1.55; }
@@ -62,7 +62,7 @@
 .links {
   display: flex;
   flex-wrap: wrap;
-  gap: 6px 18px;
-  margin-top: 12px;
+  gap: 0 20px;
+  margin-top: 4px;
   font-size: 14px;
 }

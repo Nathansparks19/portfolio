@@ -31,9 +31,10 @@
   font: 500 14px var(--font);
   color: var(--ink);
   background: transparent;
-  border: 1px solid var(--rule);
+  border: 1px solid var(--control);
   border-radius: 999px;
-  padding: 8px 14px;
+  min-height: 44px;
+  padding: 0 16px;
   cursor: pointer;
   transition: background .15s, border-color .15s, color .15s;
 }
