@@ -13,7 +13,7 @@ export default function ProjectCard({ p }) {
     <article className={styles.card}>
       <Link to={`/work/${p.slug}`} className={styles.cover} aria-label={`${p.title} case study`}>
         {p.image ? (
-          <img src={p.image} alt="" loading="lazy" />
+          <img src={p.image} alt="" loading="lazy" width="1600" height="1000" />
         ) : (
           <div className={`${styles.tile} ${toneFor(p.group)}`}>
             <span className={styles.tileKind}>{p.kind}</span>
