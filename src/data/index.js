@@ -35,7 +35,7 @@ export const projects = [
     image: '/work/dyslexpert.webp',
     problem: 'Dyslexia is often identified late, after a child has already fallen behind. Formal assessment is expensive and hard to reach for many families.',
     built: 'A web app where a child completes short game-based tasks. The responses go to a stacked ensemble model (Random Forest, XGBoost and Extra Trees) trained on data from 3,644 participants, which returns a screening result.',
-    outcome: 'The model reached 97.83% accuracy in evaluation. The research behind it was my undergraduate final-year project.',
+    outcome: 'The model reached 97.83% accuracy in evaluation.',
   },
   {
     slug: 'homeward',
@@ -166,7 +166,7 @@ export const groups = [
 export const studies = [
   {
     title: 'Early dyslexia detection with a stacked ensemble',
-    detail: 'My undergraduate final-year research. Random Forest, XGBoost and Extra Trees stacked into one classifier, trained on 3,644 participants, and now running inside DysleXpert.',
+    detail: 'My own research. Random Forest, XGBoost and Extra Trees stacked into one classifier, trained on 3,644 participants, and now running inside DysleXpert.',
     metric: '97.83%',
     metricLabel: 'accuracy',
     link: '/work/dyslexpert',
@@ -209,16 +209,16 @@ export const services = [
 export const about = {
   paragraphs: [
     'I build web products and the machine-learning models behind them, and I care about both halves: a model is only useful once people can reach it, and an app is better when it is built on evidence.',
-    'I am a final-year Computer Science student at Babcock University, specialising in artificial intelligence. I have worked as a freelance developer and designer since 2023, for clients in Nigeria, the United Kingdom and the United States.',
+    'I specialise in artificial intelligence and machine learning, and I have worked as a freelance developer and designer since 2023, for clients in Nigeria, the United Kingdom and the United States.',
   ],
   experience: [
     { role: 'Head of Media', org: 'Ignite Teens, Global Impact Church', years: '2025 to now' },
     { role: 'Freelance developer and designer', org: 'Self-employed', years: '2023 to now' },
-    { role: 'Virtual Assistant', org: 'ABC Kids Foundation', years: '2022 to 2024' },
+    { role: 'Virtual Assistant', org: 'ABC Kids Foundation', years: '2022 to now' },
   ],
   facts: [
     { label: 'Based in', value: 'Lagos, Nigeria. Works remotely.' },
-    { label: 'Studying', value: 'BSc Computer Science, Babcock University, 2027' },
+    { label: 'Specialism', value: 'Artificial intelligence and machine learning' },
     { label: 'Tools', value: 'React, TypeScript, Next.js, FastAPI, Python, Supabase, PostgreSQL, scikit-learn, XGBoost, Claude API, Vercel' },
   ],
 }
