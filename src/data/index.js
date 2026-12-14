@@ -35,7 +35,7 @@ export const projects = [
     image: '/work/dyslexpert.webp',
     problem: 'Dyslexia is often identified late, after a child has already fallen behind. Formal assessment is expensive and hard to reach for many families.',
     built: 'A web app where a child completes short game-based tasks. The responses go to a stacked ensemble model (Random Forest, XGBoost and Extra Trees) trained on data from 3,644 participants, which returns a screening result.',
-    outcome: 'The model reached 97.83% accuracy in evaluation.',
+    outcome: 'On a held-out test set (20% of the data, never seen in training) the model reached 97.83% accuracy, 91.4% precision, 92.5% recall and a 92.0% F1-score. F1 matters here because only about 1 in 9 participants had dyslexia. The research behind it was my undergraduate final-year project.',
   },
   {
     slug: 'homeward',
@@ -166,9 +166,9 @@ export const groups = [
 export const studies = [
   {
     title: 'Early dyslexia detection with a stacked ensemble',
-    detail: 'My own research. Random Forest, XGBoost and Extra Trees stacked into one classifier, trained on 3,644 participants, and now running inside DysleXpert.',
+    detail: 'My undergraduate final-year research. Random Forest, XGBoost and Extra Trees stacked into one classifier, trained on 3,644 participants, and now running inside DysleXpert.',
     metric: '97.83%',
-    metricLabel: 'accuracy',
+    metricLabel: 'accuracy on held-out test data (F1 92.0%)',
     link: '/work/dyslexpert',
   },
   {
