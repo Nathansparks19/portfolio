@@ -59,7 +59,7 @@ export default function ProjectDetail() {
 
       {p.image && (
         <figure className={styles.shot}>
-          <img src={p.image} alt={`Screenshot of ${p.title}`} />
+          <img src={p.image} alt={`Screenshot of ${p.title}`} width="1600" height="1000" />
         </figure>
       )}
 
