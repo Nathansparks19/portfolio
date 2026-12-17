@@ -209,7 +209,7 @@ export const services = [
 export const about = {
   paragraphs: [
     'I build web products and the machine-learning models behind them, and I care about both halves: a model is only useful once people can reach it, and an app is better when it is built on evidence.',
-    'I specialise in artificial intelligence and machine learning, and I have worked as a freelance developer and designer since 2023, for clients in Nigeria, the United Kingdom and the United States.',
+    'I build web apps and AI-powered tools by working with AI coding assistants, and I have worked as a freelance developer and designer since 2023, for clients in Nigeria, the United Kingdom and the United States.',
   ],
   experience: [
     { role: 'Head of Media', org: 'Ignite Teens, Global Impact Church', years: '2025 to now' },
@@ -218,7 +218,7 @@ export const about = {
   ],
   facts: [
     { label: 'Based in', value: 'Lagos, Nigeria. Works remotely.' },
-    { label: 'Specialism', value: 'Artificial intelligence and machine learning' },
+    { label: 'How I work', value: 'AI-assisted development, from idea to live product' },
     { label: 'Tools', value: 'React, TypeScript, Next.js, FastAPI, Python, Supabase, PostgreSQL, scikit-learn, XGBoost, Claude API, Vercel' },
   ],
 }
